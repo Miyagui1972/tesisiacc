@@ -1252,7 +1252,7 @@ Este documento contiene toda la información necesaria para:
 
 **Fecha de creación:** 30 de Octubre, 2025  
 **Versión:** 1.0  
-**Autor:** DeepAgent - Abacus.AI
+**Autor:** Jose Vergara
 
 ---
 
