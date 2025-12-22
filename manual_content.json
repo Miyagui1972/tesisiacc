@@ -1,0 +1,3667 @@
+[
+  {
+    "type": "paragraph",
+    "text": "MANUAL PROGRAMA ANALYTICS FÚTBOL",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "ESCUELAS DE FÚTBOL ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Autor: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Juan Daniel Arestizábal Guevara ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "DT Fútbol Profesional ATFA ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Manual Programa Escuelas de Futbol ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "de Analytics Fútbol",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Este manual es para el programa Escuelas de Fútbol de Analytics Fútbol que busca ser una herramienta para el control y gestión de este tipo de escuelas. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "A través de un lenguaje visual intuitivo permitirán al director, colaborador, apodera, alumno, etc. Tener un manejo claro y fácil de la información que va desde asistencias y pagos hasta la gestión e inventario del equipamiento. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "A. Usuarios del Programa ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "El programa se divide en 4 usuarios: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "A.1 Coordinador  ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Es quien gestiona todos los usuarios y puede tener acceso a todos los módulos del programa. Es la cabeza, es quien crea usuarios y asigna los módulos, pudiendo agregarlos o quitarlos dependiendo del tipo de usuario. De acuerdo a la organización de la escuela puede ser el Director, el Coordinador o el Gerente General",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "A.2 No Profesor ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Es un usuario que como su nombre lo dice, no es profesor. Es parte de la estructura de la escuela, pero no imparte clases. Es una persona que ayuda en el funcionamiento puntual en las sesiones de entrenamiento o en la gestión diaria. Ejemplo: Persona encargada de toma de asistencia y pagos. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "A.3 Profesor ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Persona cualificada o en proceso de formación encargada en impartir las clases. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "A.4 Alumno y / o Apoderado ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Este usuario de divide en 2 Sub-Usuarios ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "4.4.1 Alumno: ",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "Persona que asiste a las clases para aprender y tiene acceso al programa a través de su propia clave. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "4.4.2 Apoderado: ",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "Responsable de él o los alumnos que participan en la escuela. De tener más de un alumno a su cargo podrá en su sesión tener acceso a todos los alumnos que están bajo su tutela. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "B. Ingreso de cada usuario ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cada usuario al para poder ingresar debe completar 3 celdas las cuales direccionaran a los módulos de cada uno. Las celdas son:",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "B.1 Elegir Escuela: ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Las escuelas vienen por defecto. Todos los usuarios están vinculados a una escuela específica que contrato el programa para gestionar su organización ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "B.2 Rut Usuario: ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El usuario debe ingresar el numero de identificación nacional. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "B.3 Clave: ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "La clave es personal y es entregada por el Coordinador de cada Escuela. No es una clave que se pueda modificada algún usuario que no sea el Coordinador  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "C. Módulos por usuario",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al ingresar a su sesión el usuario verá a un módulo llamado RESUMEN en el se podrá ver la información básica del usuario y los módulos a los cuales puede acceder a través de un menú con de iconos descriptivos los cuales al cliquearlos permite interactuar con el programa. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Los usuarios tienen acceso a distintos módulos dependiendo de su categoría, habiendo algunos módulos que son base y otros módulos que son opcionales y dependen del Coordinador de escuela habilitarlos o no. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Los módulos por usuarios con los siguientes: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.1 Módulos Coordinador: ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.1.1 Módulos Base Coordinador ",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.2 Módulos No Profesor ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.2.1 Módulos Base No Profesor ",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.2.2 Módulos Opcionales No Profesor",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.3 Profesor ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.3.1 Módulos Base Profesor  ",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.3.2 Módulos Opcionales Profesor",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.4 Alumno y/o Apoderado  ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.4.1 Módulos Base Alumno y/o Apoderado",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "C.4.2 Módulos Opcionales Alumno y/o Apoderado",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "D Descripción de módulos ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.1 Emergencias ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Usuarios vinculados al módulo: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cuenta con 3 sub módulos: Alumnos, Profesores y No Profesores ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.1.1 Sub Módulo Alumnos ",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuenta con 4 columnas: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Alumno: En el cual aparece el nombre corto del alumno (Nombre y Apellido) y su apodo por si el alumno no es conocido por su nombre. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apoderado: En el cual aparece contacto, indicando el nivel de parentesco con el alumno y su número telefónico.  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Otro Contacto: Es otra opción de contacto en el caso que no poder comunicarse con el Apoderado. En el se indica su nombre y apellido y su número telefónico. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Centro de Salud: Lugar donde se debe trasladar al alumno en caso de emergencia y requiera asistencia superior. En ella se indica el nombre del centro de salud en la casilla “Lugar” y en la casilla “Donde” el vínculo con Google Maps, para indicar el lugar preciso y como llegar. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "También en la esquina superior izquierda hay un buscador en el cual uno puede escribir el nombre del alumno que necesita encontrar. De la misma manera los encabezados de las columnas, al cliquearlos ordenan la columna en orden alfabético para facilitar la búsqueda. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.1.2 Sub Módulo Profesores",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuenta con 3 columna: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Profesor: En el cual aparece el nombre corto del “Profesor” (Nombre y Apellido) ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Contacto: En el cual aparece el nombre del contacto al cual hay que notificar la emergencia y su número telefónico. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Centro de Salud: Lugar donde se debe trasladar al “Profesor” en caso de emergencia y requiera asistencia superior. En ella se indica el nombre del centro de salud en la casilla “Lugar” y en la casilla “Donde” el vínculo con Google Maps, para indicar el lugar preciso y como llegar. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "También en la esquina superior izquierda hay un buscador en el cual uno puede escribir el nombre del “Profesor” que necesita encontrar. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.1.3 Sub Módulo No Profesores",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuenta con 3 columna: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Profesor: En el cual aparece el nombre corto del “No Profesor” (Nombre y Apellido) ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Contacto: En el cual aparece el nombre del contacto al cual hay que notificar la emergencia y su número telefónico. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Centro de Salud: Lugar donde se debe trasladar al “No Profesor” en caso de emergencia y requiera asistencia superior. En ella se indica el nombre del centro de salud en la casilla “Lugar” y en la casilla “Donde” el vínculo con Google Maps, para indicar el lugar preciso y como llegar. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "También en la esquina superior izquierda hay un buscador en el cual uno puede escribir el nombre del “No Profesor” que necesita encontrar. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.2 Recursos Humanos ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Usuarios vinculados al módulo: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cuenta con 2 sub módulos: Profesores y No Profesores ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.2.1 Sub Módulo Profesores",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuenta con 9 Columnas ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Foto: En el cual aparece la foto del profesor para que sea fácil de identificar ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre:  En el cual aparece el nombre corto del “Profesor” (Nombre y Apellido) ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Rut: número de identificación nacional. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Teléfono: Número de teléfono del profesor ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Correo Electrónico: Correo electrónico del profesor ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fecha de Ingreso: Fecha en la que el profesor comenzó su vínculo con la escuela ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Asistencia Entrenamientos: Cantidad de sesiones de entrenamientos a las cuales ha asistido el profesor desde su fecha de ingreso. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Asistencia Amistosos: Cantidad de partidos amistosos a los que ha asistido en los cuales ha participado la escuela ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Asistencia Campeonatos: Cantidad de partidos oficiales a los que ha asistido en los cuales ha participado la escuela ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": " Indica que se puede editar la información del Profesor ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.2.2 Sub Módulo No Profesores",
+    "style": "Heading 3"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuenta con 10 Columnas ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Foto: En el cual aparece la foto del “No Profesor” para que sea fácil de identificar ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cargo: Indica la función que tiene el “No profesor” en la Escuela ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre:  En el cual aparece el nombre corto del “No Profesor” (Nombre y Apellido) ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Rut: número de identificación nacional. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Teléfono: Número de teléfono del “No Profesor” ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Correo Electrónico: Correo electrónico del “No Profesor” ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fecha de Ingreso: Fecha en la que el “No Profesor” comenzó su vínculo con la escuela ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Asistencia Entrenamientos: Cantidad de sesiones de entrenamientos a las cuales ha asistido el “No Profesor” desde su fecha de ingreso. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Asistencia Amistosos: Cantidad de partidos amistosos a los que ha asistido en los cuales ha participado la escuela ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Asistencia Campeonatos: Cantidad de partidos oficiales a los que ha asistido en los cuales ha participado la escuela ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": " Indica que se puede editar la información del No Profesor ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.3 Ver y Editar Alumno ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Usuarios vinculados al módulo: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "El módulo cuenta con 9 columnas  ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre:  En el cual aparece el nombre corto del “Alumno” (Nombre y Apellido)",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "CAT: Categoría del alumno, que es el año en que nació el alumno. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Posición: Indica la posición en el campo donde juega principalmente ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "PTJ: Puntaje. Es el valor que dio el resultado de su última Evaluación Deportiva ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Peso: Es el peso del alumno indicado en kilogramos ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Altura: Es la altura del alumno en metros ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Talla de Camiseta: Si bien están las tallas estándar XS, S, M, L, XL y XXL, se puede agregar otra medida, ya sea con números o letras. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Talla de Pantalón: Si bien están las tallas estándar XS, S, M, L, XL y XXL, se puede agregar otra medida, ya sea con números o letras. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Largo del pie: Es el largo del pie en centímetros. No se indica talla ya que entre los distintos modelos y marcas de zapatos los tamaños cambian. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "En el lado derecho del módulo se ve la información deportiva del alumno: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Icono Comparar Alumnos",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al cliquearlo se congela el alumno escogido y se abre otra ventana de diálogo con la información deportiva de otro alumno, el cual se puede ir cambiado para compararlo con el alumno que en primera instancia se estaba revisando ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.4 Crear Alineaciones  ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Usuarios vinculados al módulo: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cuenta con 3 sub módulos: Sesiones de Entrenamiento, Amistoso y Campeonato: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.4.1 Sesiones de Entrenamiento ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El sub módulo cuenta con 4 bloques",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cancha: Indica las medias de la cancha a utilizar: Cancha completa, media cancha o ¼ de cancha ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "X Lado: Indica la cantidad de jugadores por lado ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Equipos: Indica la cantidad de equipo se necesitan",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Categorías: Es para determinar de qué categoría son los alumnos que participaran de los equipos. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "El marcador de “Considerar Asistencia” es para creación de equipos en el mismo momento que se hace la sesión de entrenamientos, vinculando la toma de asistencia que se realizó previo a la sesión de entrenamiento.",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Botón crear ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al cliquearlo se crear los equipos y cada alumno queda representado por una camiseta de distinto color dependiendo del equipo al cual pertenecen, considerando sus características posicionales. En todo caso los alumnos se pueden intercambiar entre equipos arrastrándolo y posicionando arriba del jugador que se quiera reemplazar, cambian de color de camiseta inmediatamente. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Botón Random",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Ya creados los equipos el botón “Crear” cambia a “Random”. Si se cliquea “Random” los equipos vuelven a cambiar aleatoriamente, aunque se siguen considerando las características posiciónales de los alumnos. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Si se modifican algunos de los bloques de Sesión de entrenamiento el botón “Random” cambia automáticamente a “Crear”. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Formaciones",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "En la esquina inferior izquierda de cada cancha hay un icono desplegable que permite elegir el tipo de formación a utilizar. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.4.2 Amistoso ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El sub módulo cuenta con 3 bloques",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cancha: Indica las medias de la cancha a utilizar: Cancha completa, media cancha o ¼ de cancha ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "X Lado: Indica la cantidad de jugadores por lado ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Categorías: Es para determinar de qué categoría son los alumnos que participaran de los equipos. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "El marcador de “Considerar Asistencia” es para creación de equipos en el mismo momento que se realiza el amistoso, vinculando la toma de asistencia que se realizó previo al partido.",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Botón crear ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al cliquearlo se crea un equipo titular más los suplentes considerando el las características posicionales y el valor de evaluación deportiva. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Si se activa el marcador “Ver valor Deportivo” se podrá visualizar la evaluación deportiva de cada alumno. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Formaciones",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "En la esquina inferior izquierda de cada cancha hay un icono desplegable que permite elegir el tipo de formación a utilizar",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cambios de jugadores ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Para cambiar un jugador solo se debe arrastrar el jugador por sobre el jugador que se quiere cambiar y se realizar automáticamente",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuadro de Dialogo Titular y Cambio",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al seleccionar un alumno se podrán ver viendo los datos de del alumno con su valor y rombo de evaluación deportiva en un cuadro de diálogo situado en la parte inferior derecha. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Esta información siempre visualizará a 2 alumnos que van seleccionados. Por defecto queda seleccionado un alumno titular y otro alumno reserva, pero pueden seleccionar 2 titulares como 2 reservas. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.4.3 Campeonato ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El sub módulo cuenta con 4 bloques",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Campeonato: Se debe seleccionar el campeonato al cual corresponde el partido.",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cancha: Indica las medias de la cancha a utilizar: Cancha completa, media cancha o ¼ de cancha ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "X Lado: Indica la cantidad de jugadores por lado ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Plantel: Se debe seleccionar al equipo definido por lo inscritos en el campeonato. Los planteles se crean en el módulo “Campeonatos” ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "El marcador de “Considerar Asistencia” es para creación de equipos en el mismo momento que se realiza el encuentro, vinculando la toma de asistencia que se realizó previo al partido.",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Botón crear ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al cliquearlo se crea un equipo titular más los suplentes considerando el las características posicionales y el valor de evaluación deportiva. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Si se activa el marcador “Ver valor Deportivo” se podrá visualizar la evaluación deportiva de cada alumno. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Formaciones",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "En la esquina inferior izquierda de cada cancha hay un icono desplegable que permite elegir el tipo de formación a utilizar",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cambios de jugadores ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Para cambiar un jugador solo se debe arrastrar el jugador por sobre el jugador que se quiere cambiar y se realizar automáticamente",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuadro de Dialogo Titular y Cambio",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al seleccionar un alumno se podrán ver viendo los datos de del alumno con su valor y rombo de evaluación deportiva en un cuadro de diálogo situado en la parte inferior derecha. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Esta información siempre visualizará a 2 alumnos que van seleccionados. Por defecto queda seleccionado un alumno titular y otro alumno reserva, pero pueden seleccionar 2 titulares como 2 reservas. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.5 Finanzas  ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Usuarios vinculados al módulo: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cuenta con 4 sub módulos: Matrícula, Por clase, Mensualidad y Semestral: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cada submódulo esta vinculado a los alumnos que cuenten con el tipo acordado. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.5.1 Matrícula  ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Sub Módulo cuenta con 2 columnas:   ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Alumno: En el cual aparece el nombre corto del alumno (Nombre y Apellido) y su apodo por si el alumno no es conocido por su nombre. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Matrícula: Indica si el pago de la matricula está al día o existe deuda ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "En el lado superior izquierdo esta la opción “Buscar” la que permite buscar al alumno por su nombre. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.5.2 Por Clase ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Debido a la contingencia sanitaria o por los distintos tipos de realidades de los alumnos, esta opción permite llevar el registro de los alumnos que no pueden comprometerse con una mensualidad y pagan clase a clase. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Sub Módulo cuenta con 2 columnas:   ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Alumno: En el cual aparece el nombre corto del alumno (Nombre y Apellido) y su apodo por si el alumno no es conocido por su nombre. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Mes: Indica el mes con todos los días en los cuales hay clases.  De esta manera se puede llevar un registro de los pagos y si existe alguna deuda que subsanar  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "En el lado superior izquierdo esta la opción “Buscar” la que permite buscar al alumno por su nombre. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.5.3 Mensualidad",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Sub Módulo cuenta con 11 columnas:  ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Alumno: En el cual aparece el nombre corto del alumno (Nombre y Apellido) y su apodo por si el alumno no es conocido por su nombre. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "2 al 10. \tMeses Activos: Se indican los meses en que la escuela esta en funcionamiento, igualmente esos meses se pueden modificar ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Meses Inactivos: Se indican los meses en los cuales la escuela no se encuentra en funcionamiento, aunque se dejan en el calendario ya que se pueden realizar actividades asociadas a las fechas estivales.",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuadro Año",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Donde se selecciona el año que se desea consultar ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modificar Meses activo e Inactivos ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Icono que, al cliquearlo, permite editar la indicación de los meses Activos e Inactivos ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.5.4 Semestral",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Sub Módulo cuenta con 3 columnas:  ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Alumno: En el cual aparece el nombre corto del alumno (Nombre y Apellido) y su apodo por si el alumno no es conocido por su nombre. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "1º Semestre: indica como se encuentran los pagos de los alumnos que tiene el modo de pago semestral ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "2º Semestre: indica como se encuentran los pagos de los alumnos que tiene el modo de pago semestral ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.6 Tomar Asistencia ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Usuarios vinculados al módulo: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cuenta con 3 sub módulos: Alumnos, Apellido y No Profesores: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "En todos los submódulos hay un bloque común que se repite en cada uno que es “Eventos” ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.6.1 Bloque común “Eventos” ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Eventos: Son los eventos que desarrolla la escuela que se dividen en 3: \t",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "\tCada uno de estos eventos están compuestos por 3 bloques: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Icono de acuerdo al tipo de evento ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Descripción del evento ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Hora del evento ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fecha en que se realiza el evento ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cada evento debe crear y una vez creados se pueden editar  quedando registrado automáticamente en el calendario de pagos. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.6.2 Alumnos ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Submódulo se compone por 2 bloques: Eventos y Alumnos ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Alumnos: En él se describen a los alumnos de la escuela, los cuales están compuestos por 6 bloques ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuadro para cliquear la asistencia ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Foto del alumno",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Categoría (Año de nacimiento) ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Icono para registrar pago. Importante que muchas veces la persona que toma asistencia también recibe los pagos ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "\tInvitados: En la esquina superior derecha se pueden agregar a invitados. Los invitados son alumnos que no están registrados, pero se pueden agregar para llevar el registro de asistencia como para el registro económico. Lo importante es que los alumnos que se ingresan como invitados, quedan guardados para eventos posteriores. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.6.3 Profesores",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Submódulo se compone por 2 bloques: Eventos y Profesores ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Profesores: En él se describen a los alumnos de la escuela, los cuales están compuestos por 5 bloques ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuadro para cliquear la asistencia ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Foto del Profesor",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Numero de profesor de acuerdo al orden que fueron registrados ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "\tInvitados: En la esquina superior derecha se pueden agregar a invitados. Los invitados son profesores que no están registrados, pero se pueden agregar para llevar el registro de asistencia como para el registro económico. Lo importante es que los profesores que se ingresan como invitados, quedan guardados para eventos posteriores. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.6.4 No Profesores",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Submódulo se compone por 2 bloques: Eventos y No Profesores ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "No Profesores: En él se describen a los alumnos de la escuela, los cuales están compuestos por 5 bloques ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cuadro para cliquear la asistencia ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Foto del Profesor",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre del cargo o función que realice el No Profesor ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "\tInvitados: En la esquina superior derecha se pueden agregar a invitados. Los invitados son No Profesores que no están registrados, pero se pueden agregar para llevar el registro de asistencia como para el registro económico. Lo importante es que los No Profesores que se ingresan como invitados, quedan guardados para eventos posteriores. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.7 Ver Asistencia ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cuenta con 3 sub módulos: Alumnos, Profesores y No Profesores: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "En todos los submódulos hay un bloque común que se repite: “Eventos” ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.7.1 Bloque común “Eventos” ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Eventos: Son los eventos que desarrolla la escuela que se dividen en 3: \t",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "\tCada uno de estos eventos están compuestos por 3 bloques: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Icono de acuerdo al tipo de evento ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Descripción del evento ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Hora del evento ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fecha en que se realiza el evento ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Los eventos no se modifican ya que estos se crean y editan en el módulo “Tomar Asistencia”",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.7.2 Alumnos ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Submódulo se compone por 2 bloques: Eventos y Alumnos ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Alumnos: En él se describen a los alumnos de la escuela, los cuales están compuestos por 4 bloques ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Foto del alumno",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Categoría (Año de nacimiento) ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.7.3 Profesores",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Submódulo se compone por 2 bloques: Eventos y Profesores ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Profesores: En él se describen a los alumnos de la escuela, los cuales están compuestos por 5 bloques ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Foto del Profesor",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Numero de profesor de acuerdo al orden que fueron registrados ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.7.4 No Profesores",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Submódulo se compone por 2 bloques: Eventos y No Profesores ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "No Profesores: En él se describen a los alumnos de la escuela, los cuales están compuestos por 5 bloques ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Foto del Profesor",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre del cargo o función que realice el No Profesor ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.7.5 Modo Resumen ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cada submódulo al lado del icono “Por Evento” hay un icono llamado “Resumen” donde al cliquearla se ve crea una tabla donde se describe el total de asistencias por evento, considerando hasta el último evento creado. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.8 Objetivos Individuales   ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cuenta con 3 sub módulos: Objetivos Tácticos, Objetivos Técnicos y Objetivos Psicológicos.",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "El único usuario que no puede modificar el contenido es el “Alumno y/o Apoderado” ya que esta información la produce el profesor a cargo del alumno. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.8.1 Objetivos Tácticos ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Submódulo se compone por 5 bloques: Objetivos Inicial, 3 Objetivos Intermedios y Objetivo Final.",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Estos objetivos están vinculadas a acciones colectivas o individuales que afectan la relación que tiene el alumno con el resto del equipo al momento de jugar un partido de fútbol. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Objetivo Final: Es el primer objetivo que se escribe, es el resultado final que se busca lograr ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Objetivo Inicial: Es la primera acción que se debe realizar para llegar al objetivo final ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Objetivo Intermedio: Son los objetivos que se deben cumplir entre el objetivo inicial y el objetivo final. No es necesario que existan 3 objetivos intermedios, puede haber solo 1. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.8.2 Objetivos Técnicos ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Submódulo se compone por 5 bloques: Objetivos Inicial, 3 Objetivos Intermedios y Objetivo Final.",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Estos objetivos están vinculadas a acciones individuales que se deben mejorar relacionadas a los gestos técnicos de manera individual o combinados, que están vinculados al deporte: Pase, recepción, conducción, remate y dribbling.   ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Objetivo Final: Es el primer objetivo que se escribe, es el resultado final que se busca lograr ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Objetivo Inicial: Es la primera acción que se debe realizar para llegar al objetivo final ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Objetivo Intermedio: Son los objetivos que se deben cumplir entre el objetivo inicial y el objetivo final. No es necesario que existan 3 objetivos intermedios, puede haber solo 1. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.8.3 Objetivos Psicológicos ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "El Submódulo se compone por 5 bloques: Objetivos Inicial, 3 Objetivos Intermedios y Objetivo Final.",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Estos objetivos están vinculadas a la gestión de las emociones durante la práctica del deporte y de esa manera aumentar los niveles de concentración en el juego mismo y no en las externalidades que no se pueden controlar. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Objetivo Final: Es el primer objetivo que se escribe, es el resultado final que se busca lograr ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Objetivo Inicial: Es la primera acción que se debe realizar para llegar al objetivo final ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Objetivo Intermedio: Son los objetivos que se deben cumplir entre el objetivo inicial y el objetivo final. No es necesario que existan 3 objetivos intermedios, puede haber solo 1. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.9 Evaluación Física ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cuenta con 5 bloques: Identificación del alumno, Test de Agilidad, Test de Velocidad en 15 metros, Test Saltabilidad y test de distancia máxima de salto.",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al costado de cada bloque aparece este icono  el cual indica en un video como se realiza la evaluación ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Identificación del alumno: Compuesto por 6 columnas ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apodo ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Categoría ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Posición ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Puntaje  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "En el costado derecho aparece este icono        con el cual se puede cambiar el alumno que se evalúa, cambiando también la foto y la edad correspondiente al alumno ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Test de Agilidad: Es una evaluación que consta de lograr 10 posturas que permiten determinar los rangos de movilidad que tiene el alumno. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Test Velocidad en 15 metros: Es una evaluación donde se cronometra el tiempo que demora el alumno en recorrer 15 metros en línea recta. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Test Saltabilidad (Altura Máxima): Es una evaluación donde se mide la distancia que es capaz de saltar en verticalmente un alumno sin tomar impulso ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Test distancia máxima de Salto: Es una evaluación donde se mide la distancia que es capaz de saltar en horizontalmente un alumno sin tomar impulso. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.10 Evaluación Deportiva ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cuenta con 4 bloques: Identificación del alumno, Criterios de Evaluación, información posicional y grafico de valorización. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Identificación del alumno: Compuesto por 6 columnas ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apodo ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Categoría ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Posición ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Puntaje  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Criterios de Evaluación: Compuesto por 6 sub bloques que se promedian para obtener el puntaje final que aparece en el gráfico de evaluación. La valorización es realizada por un profesor y está directamente relacionada al accionar de un alumno durante un partido de fútbol, no durante sesiones entrenamientos.  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "La valorización considera una escala del 1 al 5 siento 5 el valor máximo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Los sub bloques son: ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Técnica  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fuerza",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Ataque",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Defensa",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Resistencia ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Velocidad ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Información Posicional: Indica cuales son las posiciones preferentes donde el alumno a demostrado tener mejor rendimiento. Estas posiciones preferentes en el terreno de juego pueden ir variando a lo largo del proceso formativo. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Gráfico de valorización: A través de una expresión gráfica de rombo o también conocido como gráfico de tela de araña, se indican los valores finales de las evaluaciones generando una figura con los promedios dados. En la parte superior derecha se indica el valor final de la evaluación del jugador.  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.11 Equipamiento Escuela ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cuenta con 4 sub módulos: Todo, Bodega, Equipamiento Común y Equipamiento Asignado ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Todos los submódulos están compuestos por una serie de bloques que representan cada uno un equipamiento o implemento de la escuela ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cada bloque está compuesto por celdas que indican: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Imagen el equipamiento: foto el elemento ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre del implemento",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Unidades totales del implemento",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Indicador de qué tipo de equipamiento es: Bodega, Equipamiento Común o Equipamiento Asignado ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Valor unitario del implemento",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Valor total, indicando la suma de cada valor unitario en el caso de ser un equipamiento compuesto por muchos elementos iguales ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "En cada bloque se incluye el siguiente signo  que al cliquearlo permite editar el bloque ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "En la esquina inferior derecha se indica el valor total de todo el equipamiento que se especifica en el sub módulo ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.11.1 Todo ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Es todo el equipamiento o implementos que tiene la escuela juntando las 3 categorías que se describen en lo otros sub módulos: Bodega, Equipamiento común y Equipamiento Asignado. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Lo importante de este sub módulo es que el único que valoriza el total de los elementos con los que cuenta la escuela para entrenar, desde los balones hasta las pecheras, por lo que se puede ir editando y ajustando a la realidad del mercado al momento de renovar o reponer algún elemento de la escuela. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "De esta manera se valoriza uno de los patrimonios físicos de los cuales s e debe tener más control ya que son de uso cotidiano. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.11.2 Bodega ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Son equipamiento o implementos con los que cuenta la escuela, pero no son de uso cotidiano ya sea porque son para realizar ejercicios muy específicos o por ser de gran tamaño. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cada profesor tiene la posibilidad a través de su usuario solicitar algunos de estos implementos para su sesión de entrenamiento en la medida que los necesite y no sean parte del equipamiento común.  ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.11.3 Equipamiento Común ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Son equipamientos o implementos de la escuela que no están asignados a ningún profesor, pero se llevan cotidianamente al lugar de entrenamiento al ser implementos se rápida manipulación y no requieren en un tratamiento especial. Por lo que cada profesor tiene la posibilidad de utilizarlos con libertad en la medida que no intervenga en las acciones que realice otro colega. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.11.4 Equipamiento Asignado",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Son equipamientos o implementos de la escuela asignados a un profesor y por los cuales el asignado se hace responsable hasta el final de la sesión de entrenamiento. Por lo general son implementos básicos, como los balones o pecheras, que se utilizan en todos los entrenamientos",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.12 Equipamiento Asignado (Profesores) ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cesta compuesto por 2 bloques: Equipamiento Común y Equipamiento Asignado ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Equipamiento Común: Es el equipamiento o implementos descritos en el punto D.11.3",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Equipamiento Asignado: Es el equipamiento o implementos descritos en el punto D.11.4, donde en la parte inferior derecha se puede cliquear el vínculo “Solicitar Equipamiento” que lleva directamente a los implementos asignados a la categoría bodega y que se pueden pedir específicamente para la próxima sesión de entrenamientos. Categoría descrita en el punto C.11.2",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.13 Fichas de Trabajo ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cesta compuesto por 2 bloques: Profesores y Fichas ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Profesores:  en disposición de columna se indican los nombres de los profesores y al momento de cliquearlo se despliega en el bloque de la derecha el listado de fechas realizadas por el profesor colocando en primer lugar la ficha de clase más reciente ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Ficha: El bloque se compone por 3 columnas ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fecha se subida ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre de la ficha ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Icono de descarga de la ficha ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Esta manera de visualización solo la tienen el usuario Coordinador y No Profesor ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Visualización solo profesores ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "La principal diferencia es que en los profesores no existe el bloque profesores, en vez de ello existen 2 bloques",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Descargar Ficha base: es una ficha tipo que entrega el software, pero que puede ser reemplazada por el Coordinador y adaptarlo al que ya exista en la escuela.   ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Subir ficha Base:  Es el bloque que al cliquearlo permite subir la ficha de clase ya terminada indicando nombre de la misma para poder identificarla más rápido.   ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.14 Planificación Anual ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Este módulo determina los lineamientos de contenidos a utilizar durante el año en la escuela. Si bien no es rígido ya que se puede ir adaptando a lo largo del año, da a los profesores los contenidos básicos que debe implementar en sus sesiones de entrenamiento (clases). De esta manera existe una línea de contenidos que cada profesor debe adaptar a las edades y niveles psicomotrices de los grupos de alumnos que tengan a cargo. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modulo cesta compuesto por 2 bloques: Año y Planificación Mes ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Año: Boque indica la planificación del año por meses. Al cliquear cada mes se despliegan los contenidos básicos en el bloque de la derecha “Planificación Mes”",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al momento de determinar el año se puede colocar el que va de enero a enero (hemisferio sur) o el año que va de julio a julio (hemisferio norte)  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Planificación mes: Es un bloque compuesto por 4 filas que contienen los contenidos y principios básicos que debe tener una clase durante el mes que se indica. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Los contenidos son ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Técnico ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Táctico ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Físico ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Mental ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "En el caso de cliquear la pestaña que minimiza el bloque del año, se puede visualizar la planificación mensual del mes selecciona, el del anterior y el del próximo. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Visualización solo profesores ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "En el caso de los profesores, ellos solo pueden visualizar los contenidos del bloque “Planificación Mes” y si bien pueden navegar por los otros meses, por defecto ellos ven el mes del año que esta en curso, para no incitar al error. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.15 Campeonatos ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Este módulo está compuesto por 2 bloques: Elegir Campeonato y Planteles ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Elegir Campeonato: Es un buscador que permite elegir el campeonato en el cual participa la escuela, permite agregar todos los campeonatos que se necesiten ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Plantel: Dependiendo del tipo de campeonato, o según lo organice, puede tener más de una categoría en competencia, por lo que el bloque permite agregar, los planteles (que representen a las categorías), tantos como se necesiten y con los nombres que estimen convenientes. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al cliquear un plantel este lleva va otro submódulo que permite conformar estos planteles de acuerdo a los jugadores que se encuentran habilitados para participar en dicha competición ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.15.1 Plantel",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Ya entrando en el submódulo de un plantel se agregan los jugadores que conformaran ese grupo de alumnos, considerando los criterios que permitan el campeonato (edad, excepciones, invitados, etc.). ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al agregar un alumno este se visualizará como un bloque que contiene: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "El número de jugador, nombre  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Posición ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apodo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Año de Categoría (Año de nacimiento) ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Por defecto el programa organiza a los alumnos de acuerdo a su posición en el terreno de juego en el siguiente orden: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Arquero ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Defensa ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Volante o Mediocampista ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Delantero  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Al cliquear a cualquier alumno, aparece un cuadro de diálogo que permite reemplazar o quitar al alumno del plantel, según se necesite. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.16 Datos Personales ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "Este módulo cambia dependiendo el usuario, pero la información es prácticamente la misma ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "A continuación, se indican los bloques que contiene cada módulo ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.16.1 Datos Personales Alumno y/o Apoderado ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apodo: nombre con el cual se conoce al alumno ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre Corto: Nombre y Apellido ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Categoría. Año en el que nació el alumno ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Rut: Número de identificación Nacional ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "IDENTIFICACIÓN DEL ALUMNO ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres:  Todos los nombres del alumno ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos: Todos los apellidos del alumno ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fecha de Nacimiento: agregando día, mes y año ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Edad: Se calcula solo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Dirección: Indicando Calle, número, número de departamento (en caso de ser edificio o copropiedad), comuna y ciudad ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Número de Teléfono: Indicando el país de procedencia del número de teléfono ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Correo electrónico",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "La información de contacto del alumno, es solo si este el mayor o igual a 15 años, sin embargo, el coordinador puede generar excepciones ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "IDENTIFICACIÓN DEL APODERADO ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres: Todos los nombres del apoderado ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos: todos los apellidos del apoderado ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fecha de Nacimiento: agregando día, mes y año ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Edad: Se calcula solo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Dirección: Indicando Calle, número, número de departamento (en caso de ser edificio o copropiedad), comuna y ciudad. También se da la opción de cliquear si la dirección del apoderado es la misma del alumno, de esta manera no es necesario escribir 2 veces lo mismo. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Número de Teléfono: Indicando el país de procedencia del número de teléfono. También se da la opción de agregar otro número de teléfono ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Correo electrónico",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Rut: Número de identificación Nacional ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Relación con el Alumno: es este caso están las opciones de parentesco directo desde Abuelo hasta Hermano. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Otro: en el caso de no ser familiar directo o lejano ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "OTRO CONTACTO PARA EMERGENCIAS ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Persona a la cual contactar en el caso que el apoderado no se encuentre disponible ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre: Nombre y apellido de la persona ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Número de Teléfono: Indicando el país de procedencia del número de teléfono ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.16.2 Datos Profesor  ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre Corto: Nombre y Apellido ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres:  Todos los nombres del profesor",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos: Todos los apellidos del profesor",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "IDENTIFICACIÓN DEL PROFESOR/A",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Rut: Número de identificación Nacional ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Categoría a Cargo: Permite identificar los grupos de alumno con los que trabaja el profesor en la escuela ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fecha de Nacimiento: agregando día, mes y año ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Edad: Se calcula solo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Dirección: Indicando Calle, número, número de departamento (en caso de ser edificio o copropiedad), comuna y ciudad ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Número de Teléfono: Indicando el país de procedencia del número de teléfono ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Correo electrónico",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "DATOS ACADÉMICOS ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Título profesional: título que lo habilita a dar clases o indicar que está en formación ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Año de titulación ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "EN CASO DE EMERGENCIAS ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Centro de Salud: Indicar en mapa centro de salud donde se debe trasladar al profesor en caso de emergencias",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "CONTACTO PARA EMERGENCIAS ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre: Nombre y apellido de la persona ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Número de Teléfono: Indicando el país de procedencia del número de teléfono ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.16.3 Datos No profesor ",
+    "style": "Heading 2"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre Corto: Nombre y Apellido ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombres:  Todos los nombres del profesor",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Apellidos: Todos los apellidos del profesor",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "IDENTIFICACIÓN DEL PROFESOR/A",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Rut: Número de identificación Nacional ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Categoría a Cargo: Permite identificar los grupos de alumno con los que trabaja el profesor en la escuela ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fecha de Nacimiento: agregando día, mes y año ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Edad: Se calcula solo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Dirección: Indicando Calle, número, número de departamento (en caso de ser edificio o copropiedad), comuna y ciudad ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Número de Teléfono: Indicando el país de procedencia del número de teléfono ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Correo electrónico",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Cargo: indicar el cargo o función que tiene en la escuela ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "EN CASO DE EMERGENCIAS ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Centro de Salud: Indicar en mapa centro de salud donde se debe trasladar al no profesor en caso de emergencias",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "CONTACTO PARA EMERGENCIAS ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Nombre: Nombre y apellido de la persona ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Número de Teléfono: Indicando el país de procedencia del número de teléfono ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.17 Asistencias  ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "En este módulo se ve la participación del usuario en la escuela, por lo que no se puede editar, ya que esa información la entrega la toma de asistencia.  ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Este módulo cambia un poco dependiendo el usuario, pero la información es prácticamente la misma. El Usuario Alumno y/o Profesor es el único que se diferencia del resto ya que contiene información más detallada de su participación en campeonatos. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Composición del Módulo:  ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fecha de Ingreso: Indica la fecha en la cual el usuario comenzó a ser parte de la escuela y el día en el cual se comenzó a controlar sus asistencias. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Asistencia Entrenamientos: Cantidad de sesiones (clases) a las que ha partido el usuario ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Asistencia Amistoso: Cantidad de paridos no oficiales en las que participó el usuario. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Asistencia a Campeonatos: ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "PROFESORES Y NO PROFESORES ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Elegir Campeonato: Indicar a cuál campeonato se quiere consultar la asistencia. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Total asistencia a Campeonatos: La totalidad de partidos en los que ha participado contando todos los campeonatos ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "ALUMNOS Y/O APODERADOS ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Elegir Campeonato: Indicar a cuál campeonato se quiere consultar la asistencia, donde también se indica ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Totalidad de partidos jugados por el alumno ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Tarjetas Amarillas recibidas por el alumno ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Tarjetas Rojas recibidas por el alumno ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Goles anotados por el alumno ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.18 Características Físicas (Solo Alumnos y/o Apoderados)   ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "En este módulo el alumno ingresa su información básica respecto a sus características físicas, que también servirán para realizar seguimiento y para determinar las tallas de la ropa oficial de la escuela de deba utilizar el alumno. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "El módulo está compuesto por 7 bloques: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Peso: El peso del alumno registrado en kilogramos ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Altura: Definida en metros ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Pierna hábil: Para definir la lateralidad del alumno, las opciones son: Derecho, Zurdo y Ambidiestro ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Talla Camiseta: Se indican las medidas estándar: XS, S, M, L y XL pero también se da la opción de colocar otra medida que este definida por número ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Talla Pantalón: Se indican las medidas estándar: XS, S, M, L y XL pero también se da la opción de colocar otra medida que este definida por número ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Largo Pie:  Determinada en cm ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Avatar: Es una figura representativa a las medidas entregas anteriormente, se encuentran en hombre y mujer, dependiendo del alumno.  ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.19 Características Posicionales (Solo Alumnos y/o Apoderados)   ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "En este módulo el alumno ingresa su información básica respecto a los puestos del campo de juego que considera domina de mejor manera. Sin embargo, en la medida que se va acompañando la evolución del alumno estas posiciones pueden ir siendo modificadas por los profesores. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Las características posicionales se dividen en 2 grupos. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fútbol 11 vs 11 / Fútbol 9 vs 9",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Arquero ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Defensa Central Derecho",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Defensa Central Izquierdo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Lateral Derecho",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Lateral izquierdo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Volante Central ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Volante Mixto Derecho",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Volante Mixto Izquierdo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Lateral Volante Derecho ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Lateral Volante Izquierdo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Enganche",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Segundo Delantero ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Puntero Derecho",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Puntero Izquierdo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Centro Delantero",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Fútbol 7 vs 7",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Arquero ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Defensa Central ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Lateral Derecho",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Lateral izquierdo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Volante Central ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Volante Mixto Derecho",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Volante Mixto Izquierdo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Enganche",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Segundo Delantero ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Puntero Derecho",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Puntero Izquierdo",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Centro Delantero",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.20 Datos Salud (Solo Alumnos y/o Apoderados)   ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "En este módulo el alumno ingresa su información básica respecto a sus antecedentes de salud, dispuesto en 3 bloques. ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Electrocardiograma:  Examen se debe solicitar anualmente, y se da la opción de adjuntarlo en el módulo ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Centro de Salud: Indicar en mapa centro de salud donde se debe trasladar al alumno en caso de emergencias",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Indicar Lesión o enfermedad Prexistente:  Indicar alguna condición o lesión que los profesores deben tener presentas al momento de tratar con el alumno ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "D.21 Pagos (Solo Alumnos y/o Apoderados)   ",
+    "style": "Heading 1"
+  },
+  {
+    "type": "paragraph",
+    "text": "En este módulo el Apoderado y/o Alumno puede consultar como se encuentra su situación financiera con la escuela dividida en 2 bloques: ",
+    "style": "Normal"
+  },
+  {
+    "type": "paragraph",
+    "text": "Matricula: Es el pago de inscripción y se realiza una vez al año ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "paragraph",
+    "text": "Modalidad de Pago: Como se indicó en el punto D.5 Finanzas, existen 3 modalidades de pago: por clase, mensualidad y semestral. En este bloque se indicará si el alumno tiene algún tipo de deuda o si se encuentra al día con los pagos comprometidos. ",
+    "style": "List Paragraph"
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "01 / EMERGENCIAS",
+        "02 / RECURSOS\nHUMANOS",
+        "03 / VER Y EDITAR ALUMNOS",
+        "04 / CREAR ALINEACIONES",
+        "05 / FINANZAS"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "06 / TOMAR ASISTENCIAS",
+        "07 / VER\nASISTENCIA",
+        "08 / OBJETIVOS INDIVIDUALES",
+        "09 / EVALUACIÓN FÍSICA",
+        "10 / EVALUACIÓN DEPORTIVA"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "11 / EQUIPAMIENTO ESCUELA",
+        "12 / FICHAS DE TRABAJO",
+        "13 / PLANIFICACIÓN ANUAL",
+        "14 / CAMPEONATOS"
+      ],
+      [
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "01 / EMERGENCIAS",
+        "02 / DATOS PERSONALES",
+        "03 / FINANZAS",
+        "04 / TOMAR\nASISTENCIA",
+        "05 / VER ASISTENCIA"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "06 / EQUIPAMIENTO ESCUELA",
+        "07 / ASISTENCIAS"
+      ],
+      [
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "01 / RECURSOS\nHUMANOS",
+        "02 / VER Y EDITAR ALUMNOS",
+        "03 / CREAR ALINEACIONES",
+        "04 / FICHAS DE TRABAJO",
+        "05 / PLANIFICACIÓN ANUAL"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "06 / CAMPEONATOS\n"
+      ],
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "01 / EMERGENCIAS",
+        "02 / DATOS PERSONALES",
+        "03 / VER Y EDITAR ALUMNOS",
+        "04 / CREAR ALINEACIONES ",
+        "05 / EQUIPAMIENTO \nASIGNADO"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "06 / ASISTENCIAS\n",
+        "07 / TOMAR\nASISTENCIA"
+      ],
+      [
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "01 / OBJETIVOS INDIVIDUALES ",
+        "02 / EVALUACIÓN FÍSICA",
+        "03 / EVALUACIÓN DEPORTIVA",
+        "04 / FICHAS DE TRABAJO",
+        "05 / PLANIFICACIÓN ANUAL"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "01 / DATOS PERSONALES",
+        "02/CARACTERÍSTICAS FÍSICAS",
+        "03/CARACTERÍSTICAS POSICIONALES",
+        "04 / DATOS SALUD",
+        "05 / PAGOS"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "06 / ASISTENCIAS\n"
+      ],
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "01 / OBJETIVOS INDIVIDUALES ",
+        "02 / EVALUACIÓN FÍSICA",
+        "03 / EVALUACIÓN DEPORTIVA"
+      ],
+      [
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "",
+        "Sesiones de Entrenamiento"
+      ],
+      [
+        "",
+        "Partidos Amistoso"
+      ],
+      [
+        "",
+        "Partidos de Campeonato"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "",
+        "Sesiones de Entrenamiento"
+      ],
+      [
+        "",
+        "Partidos Amistoso"
+      ],
+      [
+        "",
+        "Partidos de Campeonato"
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        ""
+      ]
+    ]
+  },
+  {
+    "type": "table",
+    "data": [
+      [
+        "Usuario ",
+        "Editar",
+        "Ver"
+      ],
+      [
+        "Coordinador ",
+        "",
+        ""
+      ],
+      [
+        "No profesor ",
+        "",
+        ""
+      ],
+      [
+        "Profesor ",
+        "",
+        ""
+      ],
+      [
+        "Alumno y/o Apoderado",
+        "",
+        ""
+      ]
+    ]
+  }
+]

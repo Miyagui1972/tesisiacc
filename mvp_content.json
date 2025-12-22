@@ -1,0 +1,5125 @@
+[
+  {
+    "slide_number": 1,
+    "title": "",
+    "content": [
+      "ESCUELA DE \nFÚTBOL",
+      "© 2021, SOFTWARE Analytics Fútbol Escuelas de Fútbol, Juan Daniel Arestizábal Guevara\nNº 2021-A-4659 / Departamento de Derechos Intelectuales "
+    ]
+  },
+  {
+    "slide_number": 2,
+    "title": "",
+    "content": [
+      "Alumno y/o Apoderado",
+      "Escuela de Fútbol ",
+      "Profesor",
+      "No Profesor",
+      "Coordinador"
+    ]
+  },
+  {
+    "slide_number": 3,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Alumno y/o Apoderado ",
+      "Recordar Clave",
+      "ENTRAR"
+    ]
+  },
+  {
+    "slide_number": 4,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Alumno y/o Apoderado ",
+      "APODO 1\n\nNOMBRES 1\nAPELLIDOS 1\n\nEDAD\n",
+      "APODO 2\n\nNOMBRES 2\nAPELLIDOS 2\n\nEDAD",
+      "APODO 3\n\nNOMBRES 3\nAPELLIDOS 3\n\nEDAD",
+      "ELEGIR ALUMNO ",
+      "PRÓXIMA ACTIVIDAD",
+      "ASISTIRÁ",
+      "SI",
+      "NO",
+      "SI",
+      "NO",
+      "SI",
+      "NO",
+      "Redes Sociales \nEscuela\n"
+    ]
+  },
+  {
+    "slide_number": 5,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Alumno y/o Apoderado / Resumen",
+      "APODO 1\n\nNOMBRES 1\nAPELLIDOS 1\n\nEDAD\n\nPOSICIÓN\n\nCATEGORÍA ",
+      "POSICIÓN EN LA CANCHA ",
+      "MATRICULA ",
+      "SIN DEUDA",
+      "PENDIENTE",
+      "FECHA INGRESO ESCUELA",
+      "00 / NOV /2020",
+      "Fútbol 11",
+      "MODALIDAD DE PAGO",
+      "MENSUAL",
+      "VOLVER"
+    ]
+  },
+  {
+    "slide_number": 6,
+    "title": "",
+    "content": [
+      "Ingresa foto",
+      "Apodo",
+      "Como se conoce al alumn@",
+      "Nombre Corto",
+      "Nombre y Apellido",
+      "Categoría            Rut ",
+      "Año de Nac. ",
+      "IDENTIFICACIÓN DEL ALUMN@",
+      "Nombres \nApellidos\nFecha de Nacimiento\nDirección ",
+      "-",
+      "-",
+      "día",
+      "mes",
+      "año",
+      "Nº depto.",
+      "-",
+      "-",
+      "Región ",
+      "-",
+      "Edad",
+      "00.000.000-0",
+      "Calle ",
+      "Número ",
+      "Comuna",
+      "+56",
+      "- ",
+      "@",
+      "IDENTIFICACIÓN DEL APODERADO",
+      "Nombres \nApellidos\nFecha de Nacimiento\nDirección \n\n\n\n\nRut\nRelación c/Alumno",
+      "-",
+      "-",
+      "día",
+      "mes",
+      "año",
+      "Nº depto.",
+      "-",
+      "Región ",
+      "-",
+      "Edad",
+      "Calle ",
+      "Número ",
+      "Comuna",
+      "+56",
+      "* Se bloquea Tel. / e-mail Edad  < 15",
+      "Marcar si es la misma del alumno",
+      "-",
+      "- ",
+      "@",
+      "+ Agregar Teléfono",
+      "00.000.000-0",
+      "-",
+      "-",
+      "Otro:",
+      "OTRO CONTACTO PARA EMERGENCIAS",
+      "Nombre",
+      "-",
+      "-",
+      "+56",
+      "Escuela de Fútbol / Alumno y/o Apoderado / Datos Personales",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 7,
+    "title": "",
+    "content": [
+      "Peso\n\n\nAltura\n\n\nPierna hábil\n",
+      "Talla Camiseta\n\n\nTalla Pantalón\n\n\nLargo Pie ",
+      "00,0",
+      "Kg.",
+      "00,0",
+      "Mt.",
+      "Derecho",
+      "Der.",
+      "Izq.",
+      "M",
+      "otra",
+      "-",
+      "L",
+      "otra",
+      "-",
+      "00,0",
+      "Cm.",
+      "Escuela de Fútbol / Alumno y/o Apoderado / Características Físicas",
+      "APODO 1\n\nNOMBRES 1\nAPELLIDOS 1\n\nEDAD\n\nPOSICIÓN\n\nCATEGORÍA ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 8,
+    "title": "",
+    "content": [
+      "Peso\n\n\nAltura\n\n\nPierna hábil\n",
+      "Talla Camiseta\n\n\nTalla Pantalón\n\n\nLargo Pie ",
+      "00,0",
+      "Kg.",
+      "00,0",
+      "Mt.",
+      "Derecho",
+      "Der.",
+      "Izq.",
+      "M",
+      "otra",
+      "-",
+      "L",
+      "otra",
+      "-",
+      "00,0",
+      "Cm.",
+      "Escuela de Fútbol / Alumno y/o Apoderado / Características Físicas",
+      "APODO 1\n\nNOMBRES 1\nAPELLIDOS 1\n\nEDAD\n\nPOSICIÓN\n\nCATEGORÍA ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 9,
+    "title": "",
+    "content": [
+      "NOMBRES 1\nAPELLIDOS 1",
+      " Escuela de Fútbol / Alumno y/o Apoderado / Características Posicionales",
+      "APODO 1",
+      "FÚTBOL 11",
+      "FÚTBOL 9",
+      "FÚTBOL 7",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "EDAD     POSICIÓN         CATEGORÍA ",
+      "FÚTBOL 5"
+    ]
+  },
+  {
+    "slide_number": 10,
+    "title": "",
+    "content": [
+      "Electrocardiograma ",
+      "2021",
+      "Año",
+      "1º Semestre",
+      "Entregado",
+      "- Subir examen ",
+      "Centro de Salud donde llevar ante una emergencia",
+      "- Indica en Google Maps",
+      "-\n\n",
+      "Indicar Lesión, Alergia, Condición o Enfermedad Preexistente ",
+      "Escuela de Fútbol / Alumno y/o Apoderado / Datos Salud",
+      "APODO 1\n\nNOMBRES 1\nAPELLIDOS 1\n\nEDAD\n\nPOSICIÓN\n\nCATEGORÍA ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "2º Semestre",
+      "Pendiente",
+      "Contratar Seguro Escolar "
+    ]
+  },
+  {
+    "slide_number": 11,
+    "title": "",
+    "content": [
+      "MATRICULA ",
+      "MODALIDAD DE PAGO",
+      "SIN DEUDA",
+      "PENDIENTE",
+      "Escuela de Fútbol / Alumno y/o Apoderado / Pagos",
+      "MENSUAL",
+      "APODO 1\n\nNOMBRES 1\nAPELLIDOS 1\n\nEDAD\n\nPOSICIÓN\n\nCATEGORÍA ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 12,
+    "title": "",
+    "content": [
+      "ASISTENCIA\nENTRENAMIENTOS ",
+      "ASISTENCIA\nAMISTOSOS ",
+      "00",
+      "Sesiones de ",
+      "00",
+      "Amistosos de",
+      "ASISTENCIA\nCAMPEONATOS ",
+      "Elegir Campeonato",
+      "-",
+      "00",
+      "Partidos Jugados de ",
+      "00",
+      "Tarjetas Amarillas",
+      "00",
+      "Tarjetas Rojas",
+      "00",
+      "Goles",
+      "FECHA INGRESO ESCUELA",
+      "00 / Noviembre /2020",
+      "00",
+      "00",
+      "00",
+      "Escuela de Fútbol / Alumno y/o Apoderado / Asistencias",
+      "APODO 1\n\nNOMBRES 1\nAPELLIDOS 1\n\nEDAD\n\nPOSICIÓN\n\nCATEGORÍA ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "- Detalle",
+      "- Detalle",
+      "- Detalle",
+      "00",
+      "Pases Gol",
+      "000",
+      "Minutos jugados de",
+      "000",
+      "2021",
+      "AÑO"
+    ]
+  },
+  {
+    "slide_number": 13,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor",
+      "Recordar Clave",
+      "ENTRAR"
+    ]
+  },
+  {
+    "slide_number": 14,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Resumen ",
+      "APODO\n\nNOMBRES\nAPELLIDOS\n\nEDAD\n\nPROFESIÓN\n\nCATEGORÍA/s "
+    ]
+  },
+  {
+    "slide_number": 15,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Emergencias",
+      {
+        "type": "table",
+        "data": [
+          [
+            "ALUMNO",
+            "",
+            "APODERADO",
+            "",
+            "OTRO CONTACTO ",
+            "",
+            "CENTRO DE SALUD",
+            "",
+            "ANTECEDENTE"
+          ],
+          [
+            "NOMBRE CORTO",
+            "APODO",
+            "CONTACTO ",
+            "",
+            "CONTACTO",
+            "",
+            "LUGAR ",
+            "DONDE",
+            ""
+          ],
+          [
+            "Matías Galdames",
+            "MATI",
+            "Papá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Emilio Delgado ",
+            "EMI",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Claudio Banegas",
+            "LOCO",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Julio Cuesta",
+            "MAGO",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Martina Domínguez",
+            "MARTINA",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Mario Gutiérrez",
+            "",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Daniel Ortega",
+            "DANI",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Antonio Merello",
+            "",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Diego Rodríguez",
+            "FLECHA",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Alexis Acuña",
+            "",
+            "Papá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Gianfranco Nero ",
+            "TANO",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Enzo Arizaga",
+            "VASCO",
+            "Papá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Constanza Godoy",
+            "CONY",
+            "Hermano",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Rafael Iglesias",
+            "",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Maximiliano Balotelli",
+            "MAXI",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Manuel Pedreros",
+            "MANU",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ]
+        ]
+      },
+      "BUSCAR ALUMNO ",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 16,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Emergencias",
+      {
+        "type": "table",
+        "data": [
+          [
+            "PROFESORES",
+            "CONTACTO ",
+            "CONTACTO ",
+            "CENTRO DE SALUD",
+            ""
+          ],
+          [
+            "NOMBRE CORTO",
+            "NOMBRE CONTACTO",
+            "",
+            "LUGAR ",
+            "DONDE"
+          ],
+          [
+            "Profesor 1",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 2",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 3",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 4",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 5",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 6",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 7",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 8",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 9",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 10",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 11",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 12",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ]
+        ]
+      },
+      "BUSCAR PROFESOR ",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 17,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Emergencias",
+      {
+        "type": "table",
+        "data": [
+          [
+            "PROFESORES",
+            "CONTACTO ",
+            "CONTACTO ",
+            "CENTRO DE SALUD",
+            ""
+          ],
+          [
+            "NOMBRE CORTO",
+            "NOMBRE CONTACTO",
+            "",
+            "LUGAR ",
+            "DONDE"
+          ],
+          [
+            "No Profesor 1",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 2",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 3",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 3",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 4",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 5",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 6",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ]
+        ]
+      },
+      "BUSCAR  NO PROFESOR",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 18,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Datos Personales ",
+      "Ingresa foto",
+      "Nombres ",
+      "-",
+      "Apellidos",
+      "-",
+      "IDENTIFICACIÓN DEL PROFESOR/A",
+      "Rut \nCategorías a Cargo\nFecha de Nacimiento\nDirección ",
+      "00.000.000-0",
+      "2002",
+      "día",
+      "mes",
+      "año",
+      "Nº depto.",
+      "-",
+      "-",
+      "Región ",
+      "-",
+      "Edad",
+      "Calle ",
+      "Número ",
+      "Comuna",
+      "+56",
+      "- ",
+      "@",
+      "2007",
+      "FEM",
+      "2012",
+      "Centro de Salud donde llevar ante una emergencia",
+      "- Indica en Google Maps",
+      "CONTACTO PARA EMERGENCIAS",
+      "Nombre",
+      "-",
+      "-",
+      "+56",
+      "DATOS ACADÉMICOS ",
+      "-",
+      "2018",
+      "Titulo Profesional\nAño de Titulación",
+      "+ Agregar Título ",
+      "EN CASO DE EMERGENCIAS ",
+      "Nombre Corto",
+      "Nombre y Apellido",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 19,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Ver Alumnos",
+      "COMPARAR ALUMNOS ",
+      "BUSCAR ALUMNO ",
+      "+ CREAR ALUMN@ ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "NOMBRE",
+            "CAT",
+            "POSICIÓN",
+            "PTJ",
+            "RUT",
+            "TELÉFONO"
+          ],
+          [
+            "Matías Galdames",
+            "2003",
+            "DEF / LAT",
+            "51",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Emilio Delgado",
+            "2007",
+            "VOL / VCE",
+            "59",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Claudio Banegas",
+            "2007",
+            "ARQ",
+            "59",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Julio Cuesta",
+            "2007",
+            "VOL / MIX",
+            "55",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Martina Domínguez ",
+            "2004/F",
+            "DEL / 2ºD",
+            "63",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Mario Gutiérrez",
+            "2004",
+            "DEF / CEN",
+            "44",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Daniel Ortega",
+            "2005",
+            "DEF / LAT",
+            "62",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Antonio Merello",
+            "2006",
+            "VOL / MIX",
+            "59",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Diego Rodríguez  ",
+            "2003",
+            "VOL / LVO",
+            "67",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Alexis Acuña",
+            "2004",
+            "ARQ",
+            "61",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Gianfranco Nero ",
+            "2005",
+            "DEF / CEN",
+            "64",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Enzo Arizaga",
+            "2008",
+            "DEF / CEN",
+            "42",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Constanza Godoy",
+            "2012/F",
+            "",
+            "",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Rafael Iglesias",
+            "2005",
+            "DEL / CED",
+            "51",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Maximiliano Balotelli",
+            "2008",
+            "DEL / CED",
+            "63",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Manuel Pedreros",
+            "2014",
+            "",
+            "",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 20,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Ver Alumnos",
+      "DER.",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 21,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Ver Alumnos",
+      "COMPARAR ALUMNOS ",
+      "BUSCAR ALUMNO ",
+      "+ CREAR ALUMN@ ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "NOMBRE",
+            "CAT",
+            "POSICIÓN",
+            "PTJ",
+            "RUT",
+            "TELÉFONO"
+          ],
+          [
+            "Matías Galdames",
+            "2003",
+            "DEF / LAT",
+            "51",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Emilio Delgado",
+            "2007",
+            "VOL / VCE",
+            "59",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Claudio Banegas",
+            "2007",
+            "ARQ",
+            "59",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Julio Cuesta",
+            "2007",
+            "VOL / MIX",
+            "55",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Martina Domínguez ",
+            "2004/F",
+            "DEL / 2ºD",
+            "63",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Mario Gutiérrez",
+            "2004",
+            "DEF / CEN",
+            "44",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Daniel Ortega",
+            "2005",
+            "DEF / LAT",
+            "62",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Antonio Merello",
+            "2006",
+            "VOL / MIX",
+            "59",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Diego Rodríguez  ",
+            "2003",
+            "VOL / LVO",
+            "67",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Alexis Acuña",
+            "2004",
+            "ARQ",
+            "61",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Gianfranco Nero ",
+            "2005",
+            "DEF / CEN",
+            "64",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Enzo Arizaga",
+            "2008",
+            "DEF / CEN",
+            "42",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Constanza Godoy",
+            "2012/F",
+            "",
+            "",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Rafael Iglesias",
+            "2005",
+            "DEL / CED",
+            "51",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Maximiliano Balotelli",
+            "2008",
+            "DEL / CED",
+            "63",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ],
+          [
+            "Manuel Pedreros",
+            "2014",
+            "",
+            "",
+            "00.000.000-0",
+            "+56 9 0000 0000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 22,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Ver Alumnos",
+      "VOLVER",
+      "BUSCAR ALUMNO ",
+      "+ CREAR ALUMN@ ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "NOMBRE",
+            "CAT",
+            "POSICIÓN",
+            "PTJ"
+          ],
+          [
+            "Matías Galdames",
+            "2003",
+            "DEF / LAT",
+            "51"
+          ],
+          [
+            "Emilio Delgado",
+            "2007",
+            "VOL / VCE",
+            "59"
+          ],
+          [
+            "Claudio Banegas",
+            "2007",
+            "ARQ",
+            "59"
+          ],
+          [
+            "Julio Cuesta",
+            "2007",
+            "VOL / MIX",
+            "55"
+          ],
+          [
+            "Martina Domínguez ",
+            "2004/F",
+            "DEL / 2ºD",
+            "63"
+          ],
+          [
+            "Mario Gutiérrez",
+            "2004",
+            "DEF / CEN",
+            "44"
+          ],
+          [
+            "Daniel Ortega",
+            "2005",
+            "DEF / LAT",
+            "62"
+          ],
+          [
+            "Antonio Merello",
+            "2006",
+            "VOL / MIX",
+            "59"
+          ],
+          [
+            "Diego Rodríguez  ",
+            "2003",
+            "VOL / LVO",
+            "67"
+          ],
+          [
+            "Alexis Acuña",
+            "2004",
+            "ARQ",
+            "61"
+          ],
+          [
+            "Gianfranco Nero ",
+            "2005",
+            "DEF / CEN",
+            "64"
+          ],
+          [
+            "Enzo Arizaga",
+            "2008",
+            "DEF / CEN",
+            "42"
+          ],
+          [
+            "Constanza Godoy",
+            "2012/F",
+            "",
+            ""
+          ],
+          [
+            "Rafael Iglesias",
+            "2005",
+            "DEL / CED",
+            "51"
+          ],
+          [
+            "Maximiliano Balotelli",
+            "2008",
+            "DEL / CED",
+            "63"
+          ],
+          [
+            "Manuel Pedreros",
+            "2014",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 23,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Asistencias",
+      "APODO\n\nNOMBRES\nAPELLIDOS\n\nEDAD\n\nPROFESIÓN\n\nCATEGORÍA/s ",
+      "ASISTENCIA\nENTRENAMIENTOS ",
+      "ASISTENCIA\nAMISTOSOS ",
+      "00",
+      "Sesiones de ",
+      "00",
+      "Amistosos de",
+      "ASISTENCIA\nCAMPEONATOS ",
+      "Elegir Campeonato",
+      "-",
+      "FECHA INGRESO ESCUELA",
+      "00 / Noviembre /2020",
+      "00",
+      "00",
+      "00",
+      "Partidos de ",
+      "00",
+      "Total Asistencia a Campeonatos",
+      "00",
+      "Partidos de ",
+      "00",
+      "- Detalle",
+      "- Detalle",
+      "- Detalle",
+      "- Detalle",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 24,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Tomar Asistencias",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "CATEGORÍA",
+      "2007",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "+INVITADO"
+    ]
+  },
+  {
+    "slide_number": 25,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Tomar Asistencias",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "CATEGORÍA",
+      "2007",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "EDITAR"
+    ]
+  },
+  {
+    "slide_number": 26,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Tomar Asistencias",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "NOMBRE",
+      "APELLIDO",
+      "EDITAR"
+    ]
+  },
+  {
+    "slide_number": 27,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Tomar Asistencias",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "NOMBRE",
+      "APELLIDO",
+      "EDITAR"
+    ]
+  },
+  {
+    "slide_number": 28,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Tomar Asistencias",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "CATEGORÍA",
+      "2007",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      "2007",
+      "2007",
+      "2007",
+      "2007",
+      "2007",
+      "2007",
+      "2007",
+      "MODALIDAD DE PAGO",
+      "MENSUAL",
+      "2022 / MAR",
+      "$35.000.-",
+      "2022 / ABR",
+      "NO",
+      "2022 / MAY",
+      "-",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "+INVITADO"
+    ]
+  },
+  {
+    "slide_number": 29,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Tomar Asistencias",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "CATEGORÍA",
+      "2007",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "+INVITADO"
+    ]
+  },
+  {
+    "slide_number": 30,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Tomar Asistencias",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "+INVITADO"
+    ]
+  },
+  {
+    "slide_number": 31,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Profesor / Tomar Asistencias",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "+INVITADO"
+    ]
+  },
+  {
+    "slide_number": 32,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor",
+      "Recordar Clave",
+      "ENTRAR"
+    ]
+  },
+  {
+    "slide_number": 33,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Resumen ",
+      "APODO\n\nNOMBRES\nAPELLIDOS\n\nEDAD\n\nCARGO\n"
+    ]
+  },
+  {
+    "slide_number": 34,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Emergencias",
+      "BUSCAR ALUMNO ",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "ALUMNO",
+            "",
+            "APODERADO",
+            "",
+            "OTRO CONTACTO ",
+            "",
+            "CENTRO DE SALUD",
+            "",
+            "ANTECEDENTE"
+          ],
+          [
+            "NOMBRE CORTO",
+            "APODO",
+            "CONTACTO ",
+            "",
+            "CONTACTO",
+            "",
+            "LUGAR ",
+            "DONDE",
+            ""
+          ],
+          [
+            "Matías Galdames",
+            "MATI",
+            "Papá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Emilio Delgado ",
+            "EMI",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Claudio Banegas",
+            "LOCO",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Julio Cuesta",
+            "MAGO",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Martina Domínguez",
+            "MARTINA",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Mario Gutiérrez",
+            "",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Daniel Ortega",
+            "DANI",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Antonio Merello",
+            "",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Diego Rodríguez",
+            "FLECHA",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Alexis Acuña",
+            "",
+            "Papá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Gianfranco Nero ",
+            "TANO",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Enzo Arizaga",
+            "VASCO",
+            "Papá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Constanza Godoy",
+            "CONY",
+            "Hermano",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Rafael Iglesias",
+            "",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Maximiliano Balotelli",
+            "MAXI",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Manuel Pedreros",
+            "MANU",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 35,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Emergencias",
+      {
+        "type": "table",
+        "data": [
+          [
+            "PROFESORES",
+            "CONTACTO ",
+            "CONTACTO ",
+            "CENTRO DE SALUD",
+            ""
+          ],
+          [
+            "NOMBRE CORTO",
+            "NOMBRE CONTACTO",
+            "",
+            "LUGAR ",
+            "DONDE"
+          ],
+          [
+            "Profesor 1",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 2",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 3",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 4",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 5",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 6",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 7",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 8",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 9",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 10",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 11",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 12",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ]
+        ]
+      },
+      "BUSCAR PROFESOR ",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 36,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Emergencias",
+      {
+        "type": "table",
+        "data": [
+          [
+            "PROFESORES",
+            "CONTACTO ",
+            "CONTACTO ",
+            "CENTRO DE SALUD",
+            ""
+          ],
+          [
+            "NOMBRE CORTO",
+            "NOMBRE CONTACTO",
+            "",
+            "LUGAR ",
+            "DONDE"
+          ],
+          [
+            "No Profesor 1",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 2",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 3",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 3",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 4",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 5",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 6",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ]
+        ]
+      },
+      "BUSCAR  NO PROFESOR",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 37,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Datos Personales",
+      "Ingresa foto",
+      "Nombre Corto",
+      "Nombre y Apellido",
+      "Nombres ",
+      "-",
+      "Apellidos",
+      "-",
+      "IDENTIFICACIÓN DEL PROFESOR/A",
+      "Rut \nCategorías a Cargo\nFecha de Nacimiento\nDirección ",
+      "00.000.000-0",
+      "2002",
+      "día",
+      "mes",
+      "año",
+      "Nº depto.",
+      "-",
+      "-",
+      "Región ",
+      "-",
+      "Edad",
+      "Calle ",
+      "Número ",
+      "Comuna",
+      "+56",
+      "- ",
+      "@",
+      "2007",
+      "FEM",
+      "2012",
+      "Centro de Salud donde llevar ante una emergencia",
+      "- Indica en Google Maps",
+      "CONTACTO PARA EMERGENCIAS",
+      "Nombre",
+      "-",
+      "-",
+      "+56",
+      "Tesorero",
+      "CARGO",
+      "EN CASO DE EMERGENCIAS ",
+      "FECHA INGRESO ESCUELA",
+      "00 / Noviembre /2020",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 38,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Finanzas",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "AÑO",
+      "INGRESOS",
+      "EGRESOS",
+      {
+        "type": "table",
+        "data": [
+          [
+            "MES",
+            "MARZO ",
+            "ABRIL",
+            "MAYO ",
+            "JUNIO",
+            "JULIO",
+            "AGOSO",
+            "SEPTIEMBRE",
+            "OCTUBRE",
+            "NOVIEMBRE",
+            "DICIEMBRE",
+            "TOTAL"
+          ],
+          [
+            " DIFERENCIA MENSUAL (UTILIDADES)",
+            "$24.750",
+            "$1.917.150",
+            "$444.250",
+            "-$9.200",
+            "$455.250",
+            "$468.700",
+            "$1.390.950",
+            "$400.300",
+            "$611.850",
+            "-$1.666.650",
+            "$4.037.350"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            " TOTAL INGRESO MENSUAL",
+            "$11.225.000",
+            "$10.015.000",
+            "$6.275.000",
+            "$6.180.000",
+            "$6.275.000",
+            "$6.770.000",
+            "$10.095.000",
+            "$6.130.000",
+            "$6.135.000",
+            "$6.535.000",
+            "$75.635.000"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            " INGRESO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO"
+          ],
+          [
+            " MATRÍCULAS ",
+            "$4.760.000",
+            "$0",
+            "$35.000",
+            "$0",
+            "$70.000",
+            "$35.000",
+            "$35.000",
+            "$35.000",
+            "$35.000",
+            "$35.000",
+            "$5.040.000"
+          ],
+          [
+            " PAGOS POR CLASES",
+            "$5.440.000",
+            "$5.440.000",
+            "$5.480.000",
+            "$5.480.000",
+            "$5.560.000",
+            "$5.600.000",
+            "$5.600.000",
+            "$5.640.000",
+            "$5.640.000",
+            "$5.640.000",
+            "$55.520.000"
+          ],
+          [
+            " PAGOS POR AMISTOSOS ",
+            "$825.000",
+            "$265.000",
+            "$60.000",
+            "$100.000",
+            "$45.000",
+            "$535.000",
+            "$50.000",
+            "$55.000",
+            "$60.000",
+            "$460.000",
+            "$2.455.000 "
+          ],
+          [
+            " PAGOS POR CAMPEONATOS ",
+            "$0",
+            "$3.710.000",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$3.710.000",
+            "$0",
+            "$0",
+            "$0",
+            "$7.420.000"
+          ],
+          [
+            " AUSPICIADORES ",
+            "$0",
+            "$0",
+            "$100.000",
+            "$0",
+            "$0",
+            "$0",
+            "$100.000",
+            "$0",
+            "$0",
+            "$0",
+            "$200.000"
+          ],
+          [
+            " DONACIONES, COLECTAS, RIFAS, ETC. ",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0"
+          ],
+          [
+            " VENTA DE ROPA DE LA ESCUELA  ",
+            "$200.000",
+            "$600.000",
+            "$600.000",
+            "$600.000",
+            "$600.000",
+            "$600.000",
+            "$600.000",
+            "$400.000",
+            "$400.000",
+            "$400.000",
+            "$5.000.000"
+          ]
+        ]
+      },
+      "MES A MES",
+      "GRÁFICO"
+    ]
+  },
+  {
+    "slide_number": 39,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Finanzas",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "AÑO",
+      "INGRESOS",
+      "EGRESOS",
+      "MES A MES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "MES",
+            "MARZO ",
+            "ABRIL",
+            "MAYO ",
+            "JUNIO",
+            "JULIO",
+            "AGOSO",
+            "SEPTIEMBRE",
+            "OCTUBRE",
+            "NOVIEMBRE",
+            "DICIEMBRE",
+            "TOTAL"
+          ],
+          [
+            " DIFERENCIA MENSUAL (UTILIDADES)",
+            "$24.750",
+            "$1.917.150",
+            "$444.250",
+            "-$9.200",
+            "$455.250",
+            "$468.700",
+            "$1.390.950",
+            "$400.300",
+            "$611.850",
+            "-$1.666.650",
+            "$4.037.350"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            " TOTAL EGRESO MENSUAL",
+            "$11.200.250",
+            "$8.097.850",
+            "$5.830.750",
+            "$6.189.200",
+            "$5.819.750",
+            "$6.301.300",
+            "$8.704.050",
+            "$5.729.700",
+            "$5.523.150",
+            "$8.201.650",
+            "$71.597.650"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            " EGRESO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO"
+          ],
+          [
+            " IVA",
+            "$2.132.750",
+            "$1.902.850",
+            "$1.173.250",
+            "$1.174.200",
+            "$1.192.250",
+            "$1.286.300",
+            "$1.899.050",
+            "$1.164.700",
+            "$1.165.650",
+            "$1.241.650",
+            "$14.332.650"
+          ],
+          [
+            " CONTADOR",
+            "$30.000",
+            "$30.000",
+            "$30.000",
+            "$30.000",
+            "$30.000",
+            "$30.000",
+            "$30.000",
+            "$30.000",
+            "$30.000",
+            "$30.000",
+            "$300.000"
+          ],
+          [
+            " PAGOS A RECURSOS HUMANOS ",
+            "$3.360.000",
+            "$2.880.000",
+            "$3.120.000",
+            "$3.120.000",
+            "$3.120.000",
+            "$3.360.000",
+            "$3.360.000",
+            "$3.120.000",
+            "$3.120.000",
+            "$3.120.000",
+            "$31.680.000"
+          ],
+          [
+            " PAGO DE CANCHAS ",
+            "$1.100.000",
+            "$1.100.000",
+            "$1.100.000",
+            "$1.100.000",
+            "$1.100.000",
+            "$1.100.000",
+            "$1.100.000",
+            "$1.100.000",
+            "$1.100.000",
+            "$1.100.000",
+            "$11.000.000"
+          ],
+          [
+            " PAGO DE ÁRBITROS ",
+            "$97.500",
+            "$45.000",
+            "$7.500",
+            "$15.000",
+            "$7.500",
+            "$75.000",
+            "$75.000",
+            "$15.000",
+            "$7.500",
+            "$60.000",
+            "$405.000"
+          ],
+          [
+            " PAGO DE CAMPEONATOS ",
+            "$0",
+            "$1.590.000",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$1.590.000",
+            "$0",
+            "$0",
+            "$0",
+            "$3.180.000"
+          ],
+          [
+            " ROPA Y ACCESORIOS PERSONAL",
+            "$940.000",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$940.000 "
+          ],
+          [
+            " CONFECCIÓN DE ROPA ESCUELA CLASES ",
+            "$2.500.000",
+            "$500.000",
+            "$50.000",
+            "$300.000",
+            "$300.000",
+            "$100.000",
+            "$200.000",
+            "$200.000",
+            "$50.000",
+            "$200.000",
+            "$4.400.000"
+          ],
+          [
+            " MATERIALES FUNCIONAMIENTO ESCUELA ",
+            "$300.000",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$300.000"
+          ],
+          [
+            " REPOSICIÓN DE MATERIALES",
+            "$0",
+            "$0",
+            "$0",
+            "$100.000",
+            "$20.000",
+            "$0",
+            "$0",
+            "$50.000",
+            "$0",
+            "$0",
+            "$170.000"
+          ],
+          [
+            " PUBLICIDAD / CAPTACIÓN / REDES ",
+            "$600.000",
+            "$50.000",
+            "$50.000",
+            "$50.000",
+            "$50.000",
+            "$50.000",
+            "$50.000",
+            "$50.000",
+            "$50.000",
+            "$50.000",
+            "$1.050.000"
+          ],
+          [
+            " CELEBRACIONES (FIESTA FIN DE AÑO)",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$2.000.000",
+            "$2.000.000"
+          ],
+          [
+            " REGALOS CUMPLEAÑOS",
+            "$140.000",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$140.000"
+          ],
+          [
+            " REGALOS FECHAS IMPORTANTES ",
+            "$0",
+            "$0",
+            "$300.000",
+            "$300.000",
+            "$0",
+            "$300.000",
+            "$400.000",
+            "$0",
+            "$0",
+            "$400.000",
+            "$1.700.000"
+          ],
+          [
+            " PAGO DE TRANSPORTE POR VIAJES ",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0"
+          ],
+          [
+            " PAGO DE VIÁTICOS POR VIAJES",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0"
+          ],
+          [
+            " PAGO ASISTENCIA A PARTIDOS PROF.",
+            "$520.000",
+            "$560.000",
+            "$680.000",
+            "$560.000",
+            "$680.000",
+            "$680.000",
+            "$440.000",
+            "$720.000",
+            "$440.000",
+            "$320.000",
+            "$5.600.000"
+          ]
+        ]
+      },
+      "GRÁFICO"
+    ]
+  },
+  {
+    "slide_number": 40,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Finanzas",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "AÑO",
+      "INGRESOS",
+      "EGRESOS",
+      "MES A MES ",
+      "GRÁFICO",
+      "ENE",
+      "FEB",
+      "MAR",
+      "MAR",
+      "ABR",
+      "MAY",
+      "JUN",
+      "JUL",
+      "AGO",
+      "SEP",
+      "OCT",
+      "NOV",
+      "DIC",
+      {
+        "type": "table",
+        "data": [
+          [
+            " TOTAL INGRESO MENSUAL",
+            "$11.225.000"
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            " INGRESO",
+            "MONTO"
+          ],
+          [
+            " MATRÍCULAS ",
+            "$4.760.000"
+          ],
+          [
+            " PAGOS POR CLASES",
+            "$5.440.000"
+          ],
+          [
+            " PAGOS POR AMISTOSOS ",
+            "$825.000"
+          ],
+          [
+            " PAGOS POR CAMPEONATOS ",
+            "$0"
+          ],
+          [
+            " AUSPICIADORES ",
+            "$0"
+          ],
+          [
+            " DONACIONES, COLECTAS, RIFAS, ETC. ",
+            "$0"
+          ],
+          [
+            " VENTA DE ROPA DE LA ESCUELA  ",
+            "$200.000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            " TOTAL EGRESO MENSUAL",
+            "$11.200.250"
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            " EGRESO",
+            "MONTO"
+          ],
+          [
+            " IVA",
+            "$2.132.750"
+          ],
+          [
+            " CONTADOR",
+            "$30.000"
+          ],
+          [
+            " PAGOS A RECURSOS HUMANOS ",
+            "$3.360.000"
+          ],
+          [
+            " PAGO DE CANCHAS ",
+            "$1.100.000"
+          ],
+          [
+            " PAGO DE ÁRBITROS ",
+            "$97.500"
+          ],
+          [
+            " PAGO DE CAMPEONATOS ",
+            "$0"
+          ],
+          [
+            " ROPA Y ACCESORIOS PERSONAL",
+            "$940.000"
+          ],
+          [
+            " CONFECCIÓN DE ROPA ESCUELA CLASES ",
+            "$2.500.000"
+          ],
+          [
+            " MATERIALES FUNCIONAMIENTO ESCUELA ",
+            "$300.000"
+          ],
+          [
+            " REPOSICIÓN DE MATERIALES",
+            "$0"
+          ],
+          [
+            " PUBLICIDAD / CAPTACIÓN / REDES ",
+            "$600.000"
+          ],
+          [
+            " CELEBRACIONES (FIESTA FIN DE AÑO)",
+            "$0"
+          ],
+          [
+            " REGALOS CUMPLEAÑOS",
+            "$140.000"
+          ],
+          [
+            " REGALOS FECHAS IMPORTANTES ",
+            "$0"
+          ],
+          [
+            " PAGO DE TRANSPORTE POR VIAJES ",
+            "$0"
+          ],
+          [
+            " PAGO DE VIÁTICOS POR VIAJES",
+            "$0"
+          ],
+          [
+            " PAGO ASISTENCIA A PARTIDOS PROF.",
+            "$520.000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            " DIFERENCIA MENSUAL \n(UTILIDADES)"
+          ],
+          [
+            "$24.750"
+          ]
+        ]
+      },
+      "+ Agregar Ingreso",
+      "+ Agregar Egreso"
+    ]
+  },
+  {
+    "slide_number": 41,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Finanzas",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "AÑO",
+      "INGRESOS",
+      "EGRESOS",
+      {
+        "type": "table",
+        "data": [
+          [
+            "MES",
+            "MARZO ",
+            "ABRIL",
+            "MAYO ",
+            "JUNIO",
+            "JULIO",
+            "AGOSO",
+            "SEPTIEMBRE",
+            "OCTUBRE",
+            "NOVIEMBRE",
+            "DICIEMBRE",
+            "TOTAL"
+          ],
+          [
+            " DIFERENCIA MENSUAL (UTILIDADES)",
+            "$24.750",
+            "$1.917.150",
+            "$444.250",
+            "-$9.200",
+            "$455.250",
+            "$468.700",
+            "$1.390.950",
+            "$400.300",
+            "$611.850",
+            "-$1.666.650",
+            "$4.037.350"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            " TOTAL INGRESO MENSUAL",
+            "$11.225.000",
+            "$10.015.000",
+            "$6.275.000",
+            "$6.180.000",
+            "$6.275.000",
+            "$6.770.000",
+            "$10.095.000",
+            "$6.130.000",
+            "$6.135.000",
+            "$6.535.000",
+            "$75.635.000"
+          ],
+          [
+            " TOTAL EGRESO MENSUAL",
+            "$11.200.250",
+            "$8.097.850",
+            "$5.830.750",
+            "$6.189.200",
+            "$5.819.750",
+            "$6.301.300",
+            "$8.704.050",
+            "$5.729.700",
+            "$5.523.150",
+            "$8.201.650",
+            "$71.597.650"
+          ]
+        ]
+      },
+      "MES A MES",
+      "GRÁFICO"
+    ]
+  },
+  {
+    "slide_number": 42,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Tomar Asistencia",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "CATEGORÍA",
+      "2007",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      "+INVITADO",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 43,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Tomar Asistencia",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "CATEGORÍA",
+      "2007",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      "2007",
+      "2007",
+      "2007",
+      "2007",
+      "2007",
+      "2007",
+      "2007",
+      "MODALIDAD DE PAGO",
+      "MENSUAL",
+      "2022 / MAR",
+      "$35.000.-",
+      "2022 / ABR",
+      "NO",
+      "2022 / MAY",
+      "-",
+      "+INVITADO",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 44,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Tomar Asistencia",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "CATEGORÍA",
+      "2007",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      "+INVITADO",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 45,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Tomar Asistencia",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      "+INVITADO",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 46,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Tomar Asistencia",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      "+INVITADO",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 47,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Asistencias",
+      "APODO\n\nNOMBRES\nAPELLIDOS\n\nEDAD\n\nCARGO",
+      "ASISTENCIA\nENTRENAMIENTOS ",
+      "ASISTENCIA\nAMISTOSOS ",
+      "00",
+      "Sesiones de ",
+      "00",
+      "Amistosos de",
+      "ASISTENCIA\nCAMPEONATOS ",
+      "Elegir Campeonato",
+      "-",
+      "FECHA INGRESO ESCUELA",
+      "00 / Noviembre /2020",
+      "00",
+      "00",
+      "00",
+      "Partidos de ",
+      "00",
+      "Total Asistencia a Campeonatos",
+      "00",
+      "Partidos de ",
+      "00",
+      "- Detalle",
+      "- Detalle",
+      "- Detalle",
+      "- Detalle",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 48,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Recursos Humanos",
+      {
+        "type": "table",
+        "data": [
+          [
+            "Roberto \nJiménez ",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      "Nombre",
+      "Rut",
+      "Fecha Ingreso",
+      {
+        "type": "table",
+        "data": [
+          [
+            "Ernesto Maluenda",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Felipe \nReyes",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "Matías \nConstanzo",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Romina Astaburuaga",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "+ Agregar",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 49,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Recursos Humanos",
+      {
+        "type": "table",
+        "data": [
+          [
+            "Voluntario",
+            "Cecilia Montaner ",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Vice Presidente",
+            "Martina Ormazabal",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Presidente",
+            "José \nMayol",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Tesorero",
+            "Rene Maluenda",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Secretaria",
+            "Mario Garrido",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      "Nombre",
+      "Rut",
+      "Fecha Ingreso",
+      "PROFESORES",
+      "NO PROFESORES",
+      "Cargo",
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "+ Agregar",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 50,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Ver y Editar Alumnos",
+      {
+        "type": "table",
+        "data": [
+          [
+            "NOMBRE",
+            "CAT",
+            "POSICIÓN",
+            "PTJ",
+            "PESO",
+            "ALT.",
+            "",
+            "",
+            "L. PIE"
+          ],
+          [
+            "Matías Galdames",
+            "2003",
+            "DEF / LAT",
+            "51",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Emilio Delgado",
+            "2007",
+            "VOL / VCE",
+            "59",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Claudio Banegas",
+            "2007",
+            "ARQ",
+            "59",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Julio Cuesta",
+            "2007",
+            "VOL / MIX",
+            "55",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Martina Domínguez ",
+            "2004/F",
+            "DEL / 2ºD",
+            "63",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Mario Gutiérrez",
+            "2004",
+            "DEF / CEN",
+            "44",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Daniel Ortega",
+            "2005",
+            "DEF / LAT",
+            "62",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Antonio Merello",
+            "2006",
+            "VOL / MIX",
+            "59",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Diego Rodríguez  ",
+            "2003",
+            "VOL / LVO",
+            "67",
+            "78 kg",
+            "1,78 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Alexis Acuña",
+            "2004",
+            "ARQ",
+            "61",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Gianfranco Nero ",
+            "2005",
+            "DEF / CEN",
+            "64",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Enzo Arizaga",
+            "2008",
+            "DEF / CEN",
+            "42",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Constanza Godoy",
+            "2012/F",
+            "",
+            "",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Rafael Iglesias",
+            "2005",
+            "DEL / CED",
+            "51",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Maximiliano Balotelli",
+            "2008",
+            "DEL / CED",
+            "63",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Manuel Pedreros",
+            "2014",
+            "",
+            "",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ]
+        ]
+      },
+      "COMPARAR ALUMNOS ",
+      "BUSCAR ALUMNO ",
+      "+ CREAR ALUMN@ ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 51,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / No Profesor / Ver y Editar Alumnos",
+      "VOLVER",
+      "BUSCAR ALUMNO ",
+      "+ CREAR ALUMN@ ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "NOMBRE",
+            "CAT",
+            "POSICIÓN",
+            "PTJ"
+          ],
+          [
+            "Matías Galdames",
+            "2003",
+            "DEF / LAT",
+            "51"
+          ],
+          [
+            "Emilio Delgado",
+            "2007",
+            "VOL / VCE",
+            "59"
+          ],
+          [
+            "Claudio Banegas",
+            "2007",
+            "ARQ",
+            "59"
+          ],
+          [
+            "Julio Cuesta",
+            "2007",
+            "VOL / MIX",
+            "55"
+          ],
+          [
+            "Martina Domínguez ",
+            "2004/F",
+            "DEL / 2ºD",
+            "63"
+          ],
+          [
+            "Mario Gutiérrez",
+            "2004",
+            "DEF / CEN",
+            "44"
+          ],
+          [
+            "Daniel Ortega",
+            "2005",
+            "DEF / LAT",
+            "62"
+          ],
+          [
+            "Antonio Merello",
+            "2006",
+            "VOL / MIX",
+            "59"
+          ],
+          [
+            "Diego Rodríguez  ",
+            "2003",
+            "VOL / LVO",
+            "67"
+          ],
+          [
+            "Alexis Acuña",
+            "2004",
+            "ARQ",
+            "61"
+          ],
+          [
+            "Gianfranco Nero ",
+            "2005",
+            "DEF / CEN",
+            "64"
+          ],
+          [
+            "Enzo Arizaga",
+            "2008",
+            "DEF / CEN",
+            "42"
+          ],
+          [
+            "Constanza Godoy",
+            "2012/F",
+            "",
+            ""
+          ],
+          [
+            "Rafael Iglesias",
+            "2005",
+            "DEL / CED",
+            "51"
+          ],
+          [
+            "Maximiliano Balotelli",
+            "2008",
+            "DEL / CED",
+            "63"
+          ],
+          [
+            "Manuel Pedreros",
+            "2014",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 52,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador",
+      "Recordar Clave",
+      "ENTRAR"
+    ]
+  },
+  {
+    "slide_number": 53,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador / Resumen "
+    ]
+  },
+  {
+    "slide_number": 54,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador / Emergencias ",
+      "BUSCAR ALUMNO ",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "ALUMNO",
+            "",
+            "APODERADO",
+            "",
+            "OTRO CONTACTO ",
+            "",
+            "CENTRO DE SALUD",
+            "",
+            "ANTECEDENTE"
+          ],
+          [
+            "NOMBRE CORTO",
+            "APODO",
+            "CONTACTO ",
+            "",
+            "CONTACTO",
+            "",
+            "LUGAR ",
+            "DONDE",
+            ""
+          ],
+          [
+            "Matías Galdames",
+            "MATI",
+            "Papá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Emilio Delgado ",
+            "EMI",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Claudio Banegas",
+            "LOCO",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Julio Cuesta",
+            "MAGO",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Martina Domínguez",
+            "MARTINA",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Mario Gutiérrez",
+            "",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Daniel Ortega",
+            "DANI",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Antonio Merello",
+            "",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Diego Rodríguez",
+            "FLECHA",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Alexis Acuña",
+            "",
+            "Papá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Gianfranco Nero ",
+            "TANO",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Enzo Arizaga",
+            "VASCO",
+            "Papá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Constanza Godoy",
+            "CONY",
+            "Hermano",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Rafael Iglesias",
+            "",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Maximiliano Balotelli",
+            "MAXI",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ],
+          [
+            "Manuel Pedreros",
+            "MANU",
+            "Mamá",
+            "+56 9 0000 0000",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 55,
+    "title": "",
+    "content": [
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "Escuela de Fútbol / Coordinador / Emergencias ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "PROFESOR",
+            "CONTACTO ",
+            "CONTACTO ",
+            "CENTRO DE SALUD",
+            ""
+          ],
+          [
+            "NOMBRE CORTO",
+            "NOMBRE CONTACTO",
+            "",
+            "LUGAR ",
+            "DONDE"
+          ],
+          [
+            "Profesor 1",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 2",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 3",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 4",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 5",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 6",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 7",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 8",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 9",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 10",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 11",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "Profesor 12",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ]
+        ]
+      },
+      "BUSCAR PROFESOR ",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES"
+    ]
+  },
+  {
+    "slide_number": 56,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador / Emergencias ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "NO PROFESOR",
+            "CONTACTO ",
+            "CONTACTO ",
+            "CENTRO DE SALUD",
+            ""
+          ],
+          [
+            "NOMBRE CORTO",
+            "NOMBRE CONTACTO",
+            "",
+            "LUGAR ",
+            "DONDE"
+          ],
+          [
+            "No Profesor 1",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 2",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 3",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 3",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 4",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 5",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ],
+          [
+            "No Profesor 6",
+            "Nombre Apellido",
+            "+56 9 0000 0000",
+            "Centro Medico xxxxxxx",
+            ""
+          ]
+        ]
+      },
+      "BUSCAR  NO PROFESOR",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 57,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador / Recursos Humanos ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "Roberto \nJiménez ",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      "Nombre",
+      "Rut",
+      "Fecha Ingreso",
+      {
+        "type": "table",
+        "data": [
+          [
+            "Ernesto Maluenda",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Felipe \nReyes",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "Matías \nConstanzo",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Romina Astaburuaga",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "+ Agregar",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 58,
+    "title": "",
+    "content": [
+      {
+        "type": "table",
+        "data": [
+          [
+            "Voluntario",
+            "Cecilia Montaner ",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Vice Presidente",
+            "Martina Ormazabal",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Presidente",
+            "José \nMayol",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "Tesorero",
+            "Rene Maluenda",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      "Escuela de Fútbol / Coordinador / Recursos Humanos ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "Secretaria",
+            "Mario Garrido",
+            "00.000.000-0",
+            "+56 0 000 0000",
+            "profesor@correo.com",
+            "00 noviembre 0000",
+            "000",
+            "000",
+            "000"
+          ]
+        ]
+      },
+      "Nombre",
+      "Rut",
+      "Fecha Ingreso",
+      "PROFESORES",
+      "NO PROFESORES",
+      "Cargo",
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "- Quitar",
+      "+ Agregar",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 59,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador / Ver y Editar Alumnos",
+      {
+        "type": "table",
+        "data": [
+          [
+            "NOMBRE",
+            "CAT",
+            "POSICIÓN",
+            "PTJ",
+            "PESO",
+            "ALT.",
+            "",
+            "",
+            "L. PIE"
+          ],
+          [
+            "Matías Galdames",
+            "2003",
+            "DEF / LAT",
+            "51",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Emilio Delgado",
+            "2007",
+            "VOL / VCE",
+            "59",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Claudio Banegas",
+            "2007",
+            "ARQ",
+            "59",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Julio Cuesta",
+            "2007",
+            "VOL / MIX",
+            "55",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Martina Domínguez ",
+            "2004/F",
+            "DEL / 2ºD",
+            "63",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Mario Gutiérrez",
+            "2004",
+            "DEF / CEN",
+            "44",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Daniel Ortega",
+            "2005",
+            "DEF / LAT",
+            "62",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Antonio Merello",
+            "2006",
+            "VOL / MIX",
+            "59",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Diego Rodríguez  ",
+            "2003",
+            "VOL / LVO",
+            "67",
+            "78 kg",
+            "1,78 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Alexis Acuña",
+            "2004",
+            "ARQ",
+            "61",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Gianfranco Nero ",
+            "2005",
+            "DEF / CEN",
+            "64",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Enzo Arizaga",
+            "2008",
+            "DEF / CEN",
+            "42",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Constanza Godoy",
+            "2012/F",
+            "",
+            "",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Rafael Iglesias",
+            "2005",
+            "DEL / CED",
+            "51",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Maximiliano Balotelli",
+            "2008",
+            "DEL / CED",
+            "63",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ],
+          [
+            "Manuel Pedreros",
+            "2014",
+            "",
+            "",
+            "00 kg",
+            "0,00 m",
+            "L",
+            "L",
+            "00 cm"
+          ]
+        ]
+      },
+      "COMPARAR ALUMNOS ",
+      "BUSCAR ALUMNO ",
+      "+ CREAR ALUMN@ ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 60,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador / Ver y Editar Alumnos",
+      "VOLVER",
+      "BUSCAR ALUMNO ",
+      "+ CREAR ALUMN@ ",
+      {
+        "type": "table",
+        "data": [
+          [
+            "NOMBRE",
+            "CAT",
+            "POSICIÓN",
+            "PTJ"
+          ],
+          [
+            "Matías Galdames",
+            "2003",
+            "DEF / LAT",
+            "51"
+          ],
+          [
+            "Emilio Delgado",
+            "2007",
+            "VOL / VCE",
+            "59"
+          ],
+          [
+            "Claudio Banegas",
+            "2007",
+            "ARQ",
+            "59"
+          ],
+          [
+            "Julio Cuesta",
+            "2007",
+            "VOL / MIX",
+            "55"
+          ],
+          [
+            "Martina Domínguez ",
+            "2004/F",
+            "DEL / 2ºD",
+            "63"
+          ],
+          [
+            "Mario Gutiérrez",
+            "2004",
+            "DEF / CEN",
+            "44"
+          ],
+          [
+            "Daniel Ortega",
+            "2005",
+            "DEF / LAT",
+            "62"
+          ],
+          [
+            "Antonio Merello",
+            "2006",
+            "VOL / MIX",
+            "59"
+          ],
+          [
+            "Diego Rodríguez  ",
+            "2003",
+            "VOL / LVO",
+            "67"
+          ],
+          [
+            "Alexis Acuña",
+            "2004",
+            "ARQ",
+            "61"
+          ],
+          [
+            "Gianfranco Nero ",
+            "2005",
+            "DEF / CEN",
+            "64"
+          ],
+          [
+            "Enzo Arizaga",
+            "2008",
+            "DEF / CEN",
+            "42"
+          ],
+          [
+            "Constanza Godoy",
+            "2012/F",
+            "",
+            ""
+          ],
+          [
+            "Rafael Iglesias",
+            "2005",
+            "DEL / CED",
+            "51"
+          ],
+          [
+            "Maximiliano Balotelli",
+            "2008",
+            "DEL / CED",
+            "63"
+          ],
+          [
+            "Manuel Pedreros",
+            "2014",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 61,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador / Finanzas",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "AÑO",
+      "INGRESOS",
+      "EGRESOS",
+      {
+        "type": "table",
+        "data": [
+          [
+            "MES",
+            "MARZO ",
+            "ABRIL",
+            "MAYO ",
+            "JUNIO",
+            "JULIO",
+            "AGOSO",
+            "SEPTIEMBRE",
+            "OCTUBRE",
+            "NOVIEMBRE",
+            "DICIEMBRE",
+            "TOTAL"
+          ],
+          [
+            " DIFERENCIA MENSUAL (UTILIDADES)",
+            "$24.750",
+            "$1.917.150",
+            "$444.250",
+            "-$9.200",
+            "$455.250",
+            "$468.700",
+            "$1.390.950",
+            "$400.300",
+            "$611.850",
+            "-$1.666.650",
+            "$4.037.350"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            " TOTAL INGRESO MENSUAL",
+            "$11.225.000",
+            "$10.015.000",
+            "$6.275.000",
+            "$6.180.000",
+            "$6.275.000",
+            "$6.770.000",
+            "$10.095.000",
+            "$6.130.000",
+            "$6.135.000",
+            "$6.535.000",
+            "$75.635.000"
+          ],
+          [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            " INGRESO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO",
+            "MONTO"
+          ],
+          [
+            " MATRÍCULAS ",
+            "$4.760.000",
+            "$0",
+            "$35.000",
+            "$0",
+            "$70.000",
+            "$35.000",
+            "$35.000",
+            "$35.000",
+            "$35.000",
+            "$35.000",
+            "$5.040.000"
+          ],
+          [
+            " PAGOS POR CLASES",
+            "$5.440.000",
+            "$5.440.000",
+            "$5.480.000",
+            "$5.480.000",
+            "$5.560.000",
+            "$5.600.000",
+            "$5.600.000",
+            "$5.640.000",
+            "$5.640.000",
+            "$5.640.000",
+            "$55.520.000"
+          ],
+          [
+            " PAGOS POR AMISTOSOS ",
+            "$825.000",
+            "$265.000",
+            "$60.000",
+            "$100.000",
+            "$45.000",
+            "$535.000",
+            "$50.000",
+            "$55.000",
+            "$60.000",
+            "$460.000",
+            "$2.455.000 "
+          ],
+          [
+            " PAGOS POR CAMPEONATOS ",
+            "$0",
+            "$3.710.000",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$3.710.000",
+            "$0",
+            "$0",
+            "$0",
+            "$7.420.000"
+          ],
+          [
+            " AUSPICIADORES ",
+            "$0",
+            "$0",
+            "$100.000",
+            "$0",
+            "$0",
+            "$0",
+            "$100.000",
+            "$0",
+            "$0",
+            "$0",
+            "$200.000"
+          ],
+          [
+            " DONACIONES, COLECTAS, RIFAS, ETC. ",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0",
+            "$0"
+          ],
+          [
+            " VENTA DE ROPA DE LA ESCUELA  ",
+            "$200.000",
+            "$600.000",
+            "$600.000",
+            "$600.000",
+            "$600.000",
+            "$600.000",
+            "$600.000",
+            "$400.000",
+            "$400.000",
+            "$400.000",
+            "$5.000.000"
+          ]
+        ]
+      },
+      "MES A MES",
+      "GRÁFICO"
+    ]
+  },
+  {
+    "slide_number": 62,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador / Tomar Asistencia",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "CATEGORÍA",
+      "2007",
+      "+ Invitado",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 63,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador / Tomar Asistencia",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "+ Invitado",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slide_number": 64,
+    "title": "",
+    "content": [
+      "Escuela de Fútbol / Coordinador / Tomar Asistencia",
+      "+ Crear Evento",
+      "EVENTO",
+      "BUSCAR POR: ",
+      "NOMBRE",
+      "APELLIDO",
+      "+ Invitado",
+      "ALUMNOS",
+      "PROFESORES",
+      "NO PROFESORES",
+      {
+        "type": "table",
+        "data": [
+          [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  }
+]
